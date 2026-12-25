@@ -51,9 +51,9 @@ _Wenn wir dann noch Zeit haben:_ Minimap, Ressourcen farmen, Crafting und ein fr
 
 ## 📰 Diese Woche in Keldrith
 
-> _Stand: Freitag, 19.12.2026_
+> _Stand: Freitag, 25.12.2026_
 
-- 🎤 Erste große Präsentation gehalten – Live-Demo vom Login bis in die 3D-Welt. Niemand ist abgestürzt. Das Spiel auch nicht.
+- 🎄 Diese Woche wurde hinter den Kulissen mehr geschrieben als gekämpft. Neues zum Ausprobieren gibt's nicht, dafür hatten die Monster über Weihnachten frei. Sie sollten es genießen.
 
 ## 📅 Release
 
