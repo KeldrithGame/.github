@@ -51,9 +51,10 @@ _Wenn wir dann noch Zeit haben:_ Minimap, Ressourcen farmen, Crafting und ein fr
 
 ## 📰 Diese Woche in Keldrith
 
-> _Stand: Freitag, 25.12.2026_
+> _Stand: Freitag, 01.01.2027_
 
-- 🎄 Diese Woche wurde hinter den Kulissen mehr geschrieben als gekämpft. Neues zum Ausprobieren gibt's nicht, dafür hatten die Monster über Weihnachten frei. Sie sollten es genießen.
+- 🎆 Frohes neues Jahr aus Keldrith! Neues zum Ausprobieren gibt's diese Woche nicht. Unser härtester Gegner war das Raclette.
+- 🔨 Hinter den Kulissen wurde trotzdem gehämmert. Gute Vorsätze der Monster für 2027: seltener verhauen werden. Wir sehen da schwarz.
 
 ## 📅 Release
 
